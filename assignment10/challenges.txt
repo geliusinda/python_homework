@@ -1,0 +1,4 @@
+Challenges:
+1. Working with an external site felt a bit rusty because I hadn’t done scraping in a while. I re-familiarized myself with DevTools, inspected the DOM, and tested XPaths incrementally.
+2. The WebDriver installation failed due to TLS/CA certificate issues. I fixed it by using the certifi CA bundle and setting SSL_CERT_FILE and REQUESTS_CA_BUNDLE in the environment; after that webdriver_manager worked.
+3. At first I only captured 9 items (A01–A09) because the A10 link appears further down the page. I added iterative scrolling, an optional click on the cookie banner, and a fallback search for A10, then deduplicated and sorted the results.
