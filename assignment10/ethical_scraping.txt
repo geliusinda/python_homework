@@ -1,0 +1,19 @@
+Wikipedia robots.txt — analysis
+
+Restricted sections (examples):
+- /w/ , /api/ , /trap/
+- /wiki/Special: (and localized variants like /wiki/Spezial:, /wiki/Spesial:)
+- Numerous community/process pages are disallowed from crawling (e.g., Articles for Deletion, Votes/Pages/Miscellany for Deletion, Requests for Arbitration/Comment/Adminship, Copyright problems, various noticeboards), including localized variants across many language wikis.
+
+Specific user-agent rules:
+- Full Disallow for many named bots (e.g., MJ12bot, wget, HTTrack, WebReaper, WebZIP, Offline Explorer, NPBot, UbiCrawler, etc.).
+- SemrushBot has a Crawl-delay: 5.
+- Work bots like IsraBot and Orthogaffe are allowed (no Disallow).
+- For all user agents (*) there are explicit Allow exceptions for:
+  - /w/api.php?action=mobileview&
+  - /w/load.php?
+  - /api/rest_v1/?doc
+  - /w/rest.php/site/v1/sitemap
+
+Why websites use robots.txt (ethical scraping):
+Robots.txt communicates which areas of a site may or may not be crawled and how politely crawlers should behave (e.g., delays, exceptions). Respecting it reduces server load, avoids indexing or harvesting sensitive or high-churn areas, and prevents abuse. Following robots.txt is a core practice of ethical scraping because it aligns data collection with the website’s published access policies.
